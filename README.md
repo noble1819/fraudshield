@@ -31,6 +31,11 @@ OpenTrust does not allow downloading their full database. FraudShield instead ca
 
 OpenTrust reports are unverified merchant observations, not legal findings.
 
+## Marketing website
+
+Landing page (separate repo): https://github.com/noble1819/fraudshield-website  
+Live site: https://noble1819.github.io/fraudshield-website/
+
 ## Run it
 
 ```bash

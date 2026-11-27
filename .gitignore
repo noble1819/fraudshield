@@ -42,3 +42,9 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# local module build cache
+**/.gradle/
+
+# nested marketing site (own repo: noble1819/fraudshield-website)
+/website/
